@@ -1,0 +1,31 @@
+{
+  "name": "social_app_backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "bullmq": "^5.59.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "fb": "^2.0.0",
+    "instagram-private-api": "^1.46.1",
+    "jsonwebtoken": "^9.0.2",
+    "linkedin-api-client": "^0.3.0",
+    "mongoose": "^8.18.3",
+    "redis": "^5.8.2",
+    "twitter-api-v2": "^1.27.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.1"
+  }
+}
